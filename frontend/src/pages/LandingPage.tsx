@@ -390,7 +390,7 @@ export function LandingPage() {
             <Link to="/login" className="inline-flex items-center gap-2 text-ink-muted hover:text-ink">
               <Icon name="user" size={15} />Sign in
             </Link>
-            <span className="text-ink-faint">MIT licence · © 2026 Vedsai Vangapandu</span>
+            <span className="text-ink-faint">MIT licence · © 2026 ved-cmpt</span>
           </nav>
         </div>
       </footer>

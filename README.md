@@ -249,4 +249,4 @@ docker-compose.yml   Local PostgreSQL and the integrated app
 
 ## License
 
-[MIT](LICENSE) © 2026 Vedsai Vangapandu
+[MIT](LICENSE) © 2026 ved-cmpt
